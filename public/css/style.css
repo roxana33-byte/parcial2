@@ -1,0 +1,50 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #bf13a8;
+}
+
+h1 {
+  color: #333333;
+}
+
+nav a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #0ab4ca;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 6px 0;
+}
+
+label {
+  display: block;
+  margin: 8px 0 4px;
+}
+
+input, button {
+  padding: 8px;
+  margin-top: 6px;
+}
+
+button {
+  background-color: #cab40a;
+  color: rgb(83, 12, 226);
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #980874;
+}

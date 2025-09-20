@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Habitaciones</title>
+</head>
+<body>
+    <h1>Listado de Habitaciones</h1>
+    <a href="/create">Agregar Habitación</a>
+    <ul>
+        <% habitaciones.forEach(h => { %>
+            <li>
+                ID: <%= h.id %> - Habitación: <%= h.noHabitacion %>
+                <a href="/show/<%= h.id %>">Ver</a>
+            </li>
+        <% }) %>
+    </ul>
+</body>
+</html>
